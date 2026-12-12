@@ -8,7 +8,7 @@ Data scientist with an M.Sc. in Applied Mathematics (Data Science & Optimisation
 
 #### Featured project
 
-**[bayesiancl](https://github.com/Australeza/bayesiancl)**: Bayesian clustering without fixing the number of clusters.
+**[bayesiancl](https://github.com/Australeza/bayesiancl): Bayesian clustering without fixing the number of clusters.
 
 An open-source Python package I designed and built during my M.Sc. thesis internship at KPMG. You set an upper bound on the number of clusters, and the method finds the most probable partition of the data, which may use fewer clusters. It works wherever you would use K-Means, for example customer or risk segmentation.
 
