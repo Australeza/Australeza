@@ -18,7 +18,7 @@ An open-source Python package I designed and built during my M.Sc. thesis intern
 →[Airbnb Athens price prediction](https://github.com/Australeza/airbnb-athens-price-prediction): predicting nightly prices for ~9,500 listings from property, location and amenity features. Data cleaning, feature engineering and 7 regression models compared; best (random forest) test MAE ≈ €23/night. 
 Team project, ReGeneration Academy (Microsoft), 2021.
 
-→[Hotel search ranking](https://github.com/Australeza/hotel-ranking-project): learning to rank ~5M Expedia search results so that the hotels users book come first. Feature engineering (price rank, fit to user history, out-of-fold hotel popularity), grouped cross-validation and a pairwise XGBoost ranker; NDCG@5 = 0.38. Group project, VU Amsterdam, 2022.
+→[Hotel search ranking](https://github.com/Australeza/hotel-ranking-project): learning to rank ~5M Expedia search results so that the hotels users book come first. Feature engineering (price rank, fit to user history, out-of-fold hotel popularity), grouped cross-validation and a pairwise XGBoost ranker; Kaggle NDCG@5 = 0.39. Group project, VU Amsterdam, 2022; report graded 9/10.
 
 ---
 
