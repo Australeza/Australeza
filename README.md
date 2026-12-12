@@ -1,16 +1,27 @@
-## Hi there 👋
+### Hi, I'm Elisavet 👋
 
-<!--
-**Australeza/Australeza** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data scientist with an M.Sc. in Applied Mathematics (Data Science & Optimisation) from VU Amsterdam. I build statistical and machine-learning models that a business can act on: rigorous validation, quantified uncertainty and clear explanations for non-technical colleagues.
 
-Here are some ideas to get you started:
+**Open to data science and ML roles.**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+#### Featured project
+
+**[bayesiancl](https://github.com/Australeza/bayesiancl)**: Bayesian clustering without fixing the number of clusters.
+
+An open-source Python package I designed and built during my M.Sc. thesis internship at KPMG. You set an upper bound on the number of clusters, and the method finds the most probable partition of the data, which may use fewer clusters. It works wherever you would use K-Means, for example customer or risk segmentation.
+
+→ [Interactive demo](https://australeza.github.io/bayesiancl/explorer.html) · [Thesis (PDF)](https://github.com/Australeza/bayesiancl/blob/main/docs/Bayesian_Clustering_MSc.pdf)
+
+---
+
+#### Tools
+
+Python · SQL · R · PySpark · pandas · NumPy · scikit-learn · Git · Azure · Jupyter
+
+**Methods:** GLMs, regression and classification, gradient boosting, clustering, learning-to-rank, time series, Bayesian inference, cross-validation
+
+---
+
+📍 Amsterdam · Copenhagen  ·  [LinkedIn](https://www.linkedin.com/in/eliz-karanikola)
