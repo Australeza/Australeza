@@ -6,7 +6,7 @@ Data scientist with an M.Sc. in Applied Mathematics (Data Science & Optimisation
 
 ---
 
-#### Featured project
+###[Interactive demo](https://australeza.github.io/bayesiancl/explorer.html) · # Featured project
 
 **[bayesiancl](https://github.com/Australeza/bayesiancl)**: Bayesian clustering without fixing the number of clusters.
 
